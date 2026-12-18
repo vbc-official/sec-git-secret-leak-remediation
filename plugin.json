@@ -1,0 +1,17 @@
+{
+  "name": "sec-git-secret-leak-remediation",
+  "displayName": "Detecting, Revoking, and Scrubbing Leaked Secrets from Git History (Phát hiện, thu hồi và xóa Secret bị lộ khỏi lịch sử Git)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sec-git-secret-leak-remediation",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Detecting, Revoking, and Scrubbing Leaked Secrets from Git History | Phát hiện, thu hồi và xóa Secret bị lộ khỏi lịch sử Git - Cung cấp quy trình ứng cứu nhanh để phát hiện thông tin",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sec-git-secret-leak-remediation (Phát hiện, thu hồi và xóa Secret bị lộ khỏi lịch sử Git) to my current task",
+    "Validate inputs and checklist for sec-git-secret-leak-remediation"
+  ]
+}
